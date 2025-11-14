@@ -192,3 +192,33 @@
   color: #475569;
   margin: 0;
 }
+/* src/components/Reviews.css'тин аягына кошуңуз */
+
+.add-review-wrapper {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.toggle-form-btn {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1px solid #e1e5eb;
+  background-color: #ffffff;
+  color: #1a2a4d;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-form-btn:hover {
+  background-color: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+}
+
+.toggle-form-btn.active {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}

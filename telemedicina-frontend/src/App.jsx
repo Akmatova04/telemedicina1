@@ -11,6 +11,7 @@ import Doctors from './components/Doctors.jsx';
 import Consultation from './components/Consultation.jsx';
 import Services from './components/Services.jsx';
 import DoctorProfile from './components/DoctorProfile.jsx';
+import Reviews from './components/Reviews'; 
 
 const HomePage = () => (
   <>
@@ -18,6 +19,7 @@ const HomePage = () => (
     <Doctors />
     <Consultation />
     <Services />
+    <Reviews />
   </>
 );
 

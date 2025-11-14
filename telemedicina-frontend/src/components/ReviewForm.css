@@ -1,0 +1,94 @@
+/* src/components/ReviewForm.css */
+
+.review-form-container {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  margin: 40px auto 0;
+  max-width: 600px;
+  box-shadow: 0 8px 25px rgba(0, 33, 81, 0.06);
+  border: 1px solid #f0f2f5;
+}
+
+.review-form-container h3 {
+  text-align: center;
+  color: #1a2a4d;
+  font-size: 24px;
+  margin: 0 0 25px 0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e1e5eb;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+.rating-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #555;
+}
+
+.stars {
+  display: flex;
+  flex-direction: row-reverse; /* Жылдызчаларды оңдон солго тандоо үчүн */
+}
+
+.star {
+  font-size: 28px;
+  color: #e1e5eb;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.stars:hover .star {
+  color: #ffc107;
+}
+
+.star:hover ~ .star {
+  color: #ffc107;
+}
+
+.star.active {
+  color: #ffc107;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  text-align: center;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #0b5ed7;
+}
