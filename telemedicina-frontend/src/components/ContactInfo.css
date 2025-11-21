@@ -1,4 +1,4 @@
-/* src/components/ContactInfo.css (ЖАҢЫ ФАЙЛ) */
+
 
 .contact-info-container {
   margin-top: 15px;
@@ -21,7 +21,7 @@
 .contact-label {
   font-weight: 600;
   color: #333;
-  width: 120px; /* Маалыматтарды бирдей тегиздейт */
+  width: 120px; 
   flex-shrink: 0;
 }
 
@@ -31,7 +31,6 @@
   font-weight: 500;
 }
 
-/* Шилтеме эмес маалыматтар үчүн (мисалы, дарек) */
 .contact-item span.contact-value {
   color: #333;
   font-weight: 400;

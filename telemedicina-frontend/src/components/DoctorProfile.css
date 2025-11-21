@@ -6,7 +6,7 @@ body {
 }
 
 .profile-page-container {
-    max-width: 420px; /* Карточканын туурасы */
+    max-width: 420px; 
     margin: 40px auto;
     padding: 0 15px;
 }
@@ -16,13 +16,13 @@ body {
 
 .appointment-card {
     background-color: #fff;
-    border-radius: 28px; /* Четтерин дагы жумшартуу */
+    border-radius: 28px;
     padding: 24px;
-    box-shadow: 0 16px 60px rgba(108, 117, 125, 0.15); /* Көлөкөнү жакшыртуу */
+    box-shadow: 0 16px 60px rgba(108, 117, 125, 0.15);
     border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
-/* === Дарыгердин профили === */
+
 .doctor-profile-header {
     display: flex;
     align-items: center;
@@ -35,10 +35,10 @@ body {
 .profile-info h2 { font-size: 24px; font-weight: 700; color: #1a2a4d; margin: 0; line-height: 1.2; text-transform: uppercase; }
 .profile-info p { font-size: 15px; color: #6c757d; margin: 8px 0 0 0; line-height: 1.4; }
 
-/* === Онлайн-консультация бөлүгү === */
+
 .booking-section {
     padding-top: 24px;
-    text-align: center; /* Бардык элементтерди ортого тегиздөө */
+    text-align: center; 
 }
 
 .booking-title {
@@ -49,14 +49,14 @@ body {
 }
 
 .booking-price {
-    font-family: 'Georgia', serif; /* Баа үчүн кооз шрифт */
+    font-family: 'Georgia', serif; 
     font-size: 28px;
     font-weight: 600;
     color: #1a2a4d;
     margin-bottom: 24px;
 }
 
-/* === Дата тандоо баскычтары === */
+
 .date-selector {
     display: grid;
     grid-template-columns: 1fr 1fr auto;
@@ -66,23 +66,21 @@ body {
 
 .date-btn {
     padding: 12px;
-    border-radius: 14px; /* Жумшак четтер */
+    border-radius: 14px; 
     font-size: 15px;
     font-weight: 500;
     cursor: pointer;
     border: none;
-    background-color: #f0f2f5; /* Боз фон */
-    color: #495057;
+    background-color: #f0f2f5; 
     transition: all 0.2s ease;
 }
 
-/* "Сегодня" баскычынын активдүү стили */
 .date-btn.active-today {
-    background-color: #e7f1ff; /* Ачык көк фон */
+    background-color: #e7f1ff; 
     color: #007bff;
 }
 
-/* Календарь-иконка баскычы */
+
 .calendar-btn {
     width: 48px;
     height: 48px;
@@ -93,7 +91,7 @@ body {
 }
 .calendar-btn svg { width: 22px; height: 22px; fill: #6c757d; }
 
-/* === WhatsApp баскычы === */
+
 .whatsapp-btn {
     width: 100%;
     display: flex;
@@ -114,7 +112,7 @@ body {
 .whatsapp-btn:hover { background-color: #1EBE54; }
 .whatsapp-btn svg { width: 24px; height: 24px; }
 
-/* === "Задать вопрос" бөлүгү === */
+
 .inquiry-section {
     display: flex;
     justify-content: space-between;
@@ -128,8 +126,7 @@ body {
 .inquiry-doctor { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #6c757d; }
 .inquiry-doctor img { width: 32px; height: 32px; border-radius: 50%; }
 
-/* === Календардын стилдери === */
-/* ... (бул бөлүк өзгөрүүсүз калат, анткени мурункусу жакшы иштеп жаткан) ... */
+
 .react-datepicker-popper { z-index: 100 !important; }
 .react-datepicker { font-family: inherit !important; border-radius: 16px !important; border: 1px solid #dee2e6 !important; box-shadow: 0 10px 40px rgba(0,0,0,0.1) !important; }
 .react-datepicker__header { background-color: #fff !important; border-bottom: 1px solid #dee2e6 !important; border-radius: 16px 16px 0 0 !important; padding-top: 15px !important; }

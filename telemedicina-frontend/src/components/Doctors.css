@@ -1,4 +1,4 @@
-/* src/components/Doctors.css */
+
 
 .doctors-section {
   padding: 80px 0;
@@ -217,7 +217,7 @@
   margin-bottom: 20px;
 }
 
-/* === МААНИЛҮҮ ӨЗГӨРТҮҮ УШУЛ ЖЕРДЕ === */
+
 .modal-left-panel h2 {
   font-size: 22px;
   line-height: 1.3;
@@ -226,7 +226,7 @@
 }
 
 .modal-left-panel .specialty {
-  color: rgba(255, 255, 255, 0.8); /* Бул да бир аз ачыгыраак ак */
+  color: rgba(255, 255, 255, 0.8); 
   font-size: 15px;
 }
 
@@ -277,17 +277,17 @@
     flex: 0 0 100%;
   }
 }
-/* src/components/Doctors.css'теги .modal-content'ти ушуга алмаштырыңыз */
+
 
 .modal-content {
   background-color: #ffffff;
   border-radius: 24px;
-  max-width: 1000px;   /* Туурасы 800px болот */
-  width: 50%;         /* Кичинекей экрандарда экрандын 90% ээлейт */
-  max-height: 70vh;   /* Экрандан ашып кетпеши үчүн бийиктикти чектөө */
+  max-width: 1000px;   
+  width: 50%;        
+  max-height: 70vh;  
   position: relative;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
-  display: flex;        /* Эки панелге бөлүү үчүн эң маанилүү касиет */
-  overflow: hidden;     /* Ичиндеги элементтер сыртка чыкпайт */
+  display: flex;       
+  overflow: hidden;    
   animation: slideIn 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
 }

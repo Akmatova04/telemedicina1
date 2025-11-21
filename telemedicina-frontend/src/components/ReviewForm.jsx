@@ -1,9 +1,9 @@
-// src/components/ReviewForm.jsx (ОҢДОЛГОН ВЕРСИЯ)
+
 
 import React, { useState } from 'react';
-import './ReviewForm.css'; // Бул стилдер Reviews.css'тин ичинде, ошондуктан бул импорттун кереги жок болушу мүмкүн
+import './ReviewForm.css';
 
-const ReviewForm = ({ onReviewSubmit }) => { // <-- 1. onReviewSubmit деген prop кабыл алабыз
+const ReviewForm = ({ onReviewSubmit }) => { 
   const [author, setAuthor] = useState('');
   const [text, setText] = useState('');
   const [rating, setRating] = useState(5);
@@ -16,17 +16,17 @@ const ReviewForm = ({ onReviewSubmit }) => { // <-- 1. onReviewSubmit деген
       return;
     }
     
-    // 2. onReviewSubmit функциясын чакырып, ага жаңы пикирди өткөрүп беребиз
+
     onReviewSubmit({ author, text, rating });
 
-    // Форманы тазалоо
+
     setAuthor('');
     setText('');
     setRating(5);
     setError('');
   };
 
-  // Калган код өзгөргөн жок
+
   return (
     <div className="review-form-container">
       <h3>Оставить отзыв</h3>

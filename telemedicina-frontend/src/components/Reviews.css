@@ -1,6 +1,5 @@
-/* src/components/Reviews.css (БАРДЫК СТИЛДЕР УШУЛ ЖЕРДЕ) */
 
-/* === "Отзыв" секциясынын негизги стили === */
+
 .reviews-section {
   padding: 80px 0;
   background-color: #f8f9fa;
@@ -21,7 +20,7 @@
   font-size: 16px; color: #6c757d; max-width: 600px; margin: 0 auto;
 }
 
-/* === Слайдер === */
+
 .reviews-slider-wrapper { position: relative; }
 .reviews-scroll-container {
   display: flex; overflow-x: auto; scroll-behavior: smooth; padding: 10px 0 20px 0;
@@ -32,7 +31,7 @@
   display: flex; flex-wrap: nowrap; gap: 30px; padding: 0 15px;
 }
 
-/* === Пикирдин карточкасы === */
+
 .review-card {
   flex: 0 0 320px; background: white; border-radius: 24px; padding: 30px;
   border: 1px solid #f0f2f5; box-shadow: 0 8px 25px rgba(0, 33, 81, 0.06);
@@ -60,7 +59,7 @@
   font-size: 20px; color: #ffc107; margin-top: auto; position: relative; z-index: 2;
 }
 
-/* === Слайдердин баскычтары === */
+
 .scroll-btn {
   position: absolute; top: 50%; transform: translateY(-50%); z-index: 10;
   width: 48px; height: 48px; border-radius: 50%; border: 1px solid #e1e5eb;
@@ -71,7 +70,7 @@
 .scroll-btn.prev { left: -24px; }
 .scroll-btn.next { right: -24px; }
 
-/* === "Оставить отзыв" баскычы === */
+
 .add-review-wrapper { text-align: center; margin-top: 40px; }
 .toggle-form-btn {
   padding: 12px 28px; font-size: 16px; font-weight: 600; border: 1px solid #e1e5eb;
@@ -83,7 +82,7 @@
   background-color: #f8d7da; color: #721c24; border-color: #f5c6cb;
 }
 
-/* === "ОТЗЫВ КАЛТЫРУУ" ФОРМАСЫНЫН СТИЛДЕРИ === */
+
 .review-form-container {
   background: white; border-radius: 24px; padding: 30px; margin: 40px auto 0;
   max-width: 600px; box-shadow: 0 8px 25px rgba(0, 33, 81, 0.06); border: 1px solid #f0f2f5;
@@ -111,15 +110,13 @@
 }
 .submit-btn:hover { background-color: #0b5ed7; }
 
-/* Адаптивдүүлүк */
+
 @media (max-width: 768px) {
   .scroll-btn { display: none; }
   .reviews-row { padding: 0 20px; }
   .review-card { flex: 0 0 85%; }
 }
-/* src/components/Reviews.css'тин аягына кошуңуз */
 
-/* === "Өчүрүү" баскычынын стили === */
 .delete-btn {
   position: absolute;
   top: 10px;
@@ -139,15 +136,15 @@
   line-height: 1;
   transition: all 0.3s ease;
   z-index: 3;
-  opacity: 0.5; /* Адегенде анча көрүнбөйт */
+  opacity: 0.5;
 }
 
 .review-card:hover .delete-btn {
-  opacity: 1; /* Чычканды алып барганда көрүнөт */
+  opacity: 1; 
 }
 
 .delete-btn:hover {
-  background-color: #dc3545; /* Кызыл фон */
+  background-color: #dc3545;
   color: white;
   transform: scale(1.1);
 }

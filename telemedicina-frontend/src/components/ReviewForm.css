@@ -1,4 +1,4 @@
-/* src/components/ReviewForm.css */
+
 
 .review-form-container {
   background: white;
@@ -48,7 +48,7 @@
 
 .stars {
   display: flex;
-  flex-direction: row-reverse; /* Жылдызчаларды оңдон солго тандоо үчүн */
+  flex-direction: row-reverse; 
 }
 
 .star {

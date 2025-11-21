@@ -24,7 +24,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = 'django-insecure-0^c&8$!v(@sk)izt*g0w9831++h6h1&o_f$yj7rj*p^jt!y9j8'
 
-# SECURITY WARNING: don't run with debug turned on in production!
+
 DEBUG = True
 
 ALLOWED_HOSTS = []
@@ -33,7 +33,7 @@ if RENDER_EXTERNAL_HOSTNAME:
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
 
 
-# Application definition
+
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -42,11 +42,11 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    # ҮЧҮНЧҮ ТАРАПТЫН ТИРКЕМЕЛЕРИ
+
     'rest_framework',
     'corsheaders',
     
-    # СИЗДИН ТИРКЕМЕЛЕР
+  
     'main',
     'whitenoise.runserver_nostatic',
     
@@ -61,8 +61,8 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    'corsheaders.middleware.CorsMiddleware', # <-- УШУНУ КОШУҢУЗ
-    'whitenoise.middleware.WhiteNoiseMiddleware', # <-- УШУНУ КОШУҢУЗ
+    'corsheaders.middleware.CorsMiddleware', 
+    'whitenoise.middleware.WhiteNoiseMiddleware', 
     
 ]
 
@@ -86,18 +86,15 @@ TEMPLATES = [
 WSGI_APPLICATION = 'telemedicina.wsgi.application'
 
 
-# Database
-# https://docs.djangoproject.com/en/5.2/ref/settings/#databases
-# settings.py
+
 
 import os
 import dj_database_url
 
-# ... (сиздин калган setting'дериңиз)
 
-# RENDER'ДЕ ИШТЕП ЖАТКАНЫН ТЕКШЕРҮҮ
+
 if 'RENDER' in os.environ:
-    # Render'де PostgreSQL'ди колдонобуз
+ 
     DATABASES = {
         'default': dj_database_url.config(
             conn_max_age=600,
@@ -105,7 +102,7 @@ if 'RENDER' in os.environ:
         )
     }
 else:
-    # Компьютерде (локально) SQLite'ты колдонобуз
+
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.sqlite3',
@@ -114,8 +111,7 @@ else:
     }
 
 
-# Password validation
-# https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
+
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -133,8 +129,7 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 
-# Internationalization
-# https://docs.djangoproject.com/en/5.2/topics/i18n/
+
 
 LANGUAGE_CODE = 'en-us'
 
@@ -145,13 +140,10 @@ USE_I18N = True
 USE_TZ = True
 
 
-# Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_URL = 'static/'
 
-# Default primary key field type
-# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
+
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CORS_ALLOW_ALL_ORIGINS = True 
@@ -159,7 +151,7 @@ import os
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 CORS_ALLOWED_ORIGINS = [
-    # Бул жерге кийин фронтенддин дарегин жазабыз
+
 ]
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'

@@ -1,6 +1,6 @@
-// src/components/Consultation.jsx (ТОЛУК ЖАНА ОҢДОЛГОН ВЕРСИЯ)
 
-import React, { useState, useEffect, useRef } from 'react'; // <-- НЕГИЗГИ ОҢДОО УШУЛ ЖЕРДЕ
+
+import React, { useState, useEffect, useRef } from 'react'; 
 import axios from 'axios';
 import DoctorAppointmentCard from './DoctorAppointmentCard';
 import './Consultation.css';

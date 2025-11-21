@@ -1,9 +1,9 @@
-// src/App.jsx (ИМПОРТТОР ОҢДОЛДУ)
+
 
 import { Routes, Route } from 'react-router-dom';
 import './App.css';
 
-// ===== НЕГИЗГИ ОҢДОО УШУЛ ЖЕРДЕ: БАРДЫК КОМПОНЕНТТЕРДИ ИМПОРТ КЫЛАБЫЗ =====
+
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import Hero from './components/Hero.jsx';
@@ -26,7 +26,7 @@ const HomePage = () => (
 function App() {
   return (
     <div className="App">
-      {/* Эми компьютер "Header" деген эмне экенин билет */}
+    
       <Header /> 
       <main>
         <Routes>

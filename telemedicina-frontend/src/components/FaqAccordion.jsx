@@ -1,4 +1,4 @@
-// src/components/FaqAccordion.jsx (КАТАСЫ ОҢДОЛДУ)
+
 
 import React, { useState } from 'react';
 import './FaqAccordion.css';

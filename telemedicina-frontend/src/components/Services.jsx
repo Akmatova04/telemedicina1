@@ -1,11 +1,11 @@
-// src/components/Services.jsx (МОДАЛДЫК ТЕРЕЗЕ МЕНЕН ТОЛУКТАЛДЫ)
 
-import React, { useState } from 'react'; // <-- 1. useState'ти импорт кылабыз
+
+import React, { useState } from 'react'; 
 import './Services.css';
 
-// ===== 2. КЫЗМАТТАРДЫН ТОЛУК СҮРӨТТӨМӨСҮ МЕНЕН МАССИВ ТҮЗӨБҮЗ =====
+
 const serviceList = [
-  // Сол колонка
+
   { 
     id: 1, 
     title: 'ГИНЕКОЛОГИЯ', 
@@ -28,7 +28,7 @@ const serviceList = [
     description: `Изучает сердце и кровеносные сосуды. Кардиолог помогает при проблемах с давлением, аритмиях, ишемической болезни сердца.\n\nК нам можно обратиться онлайн, если у вас: боли в груди (для первичной оценки), скачки давления, аритмии, для коррекции медикаментозной терапии, расшифровки ЭКГ или получения рекомендаций по здоровому образу жизни.`
   },
   
-  // Ортодогу узун колонка
+  
   { 
     id: 2, 
     title: 'ТЕРАПЕВТ', 
@@ -37,7 +37,7 @@ const serviceList = [
     description: `Основа медицины, ваш первый контакт при любых недомоганиях. Терапевт диагностирует и лечит широкий спектр заболеваний, а также направляет к узким специалистам.\n\nК нам можно обратиться онлайн, если у вас: симптомы ОРВИ, простуды, гриппа, общая слабость, повышение температуры, недомогания, для расшифровки анализов, получения больничного листа или общих рекомендаций по здоровью.` 
   },
   
-  // Оң колонка
+  
   { 
     id: 3, 
     title: 'ГАСТРОЭНТЕРОЛОГИЯ', 
@@ -62,7 +62,7 @@ const serviceList = [
   },
 ];
 
-// ===== 3. МОДАЛДЫК ТЕРЕЗЕ ҮЧҮН ЖАРДАМЧЫ КОМПОНЕНТ =====
+
 const Modal = ({ title, onClose, children }) => (
   <div className="modal-overlay">
     <div className="modal-content">
@@ -75,7 +75,7 @@ const Modal = ({ title, onClose, children }) => (
 
 
 const Services = () => {
-  // ===== 4. МОДАЛДЫН АБАЛЫН БАШКАРУУ ҮЧҮН STATE КОШОБУЗ =====
+
   const [selectedService, setSelectedService] = useState(null);
 
   const handleOpenModal = (service) => {
@@ -87,7 +87,7 @@ const Services = () => {
   };
 
   return (
-    <> {/* Компонентти Fragment'ке ородук, себеби модалды кошушубуз керек */}
+    <> {}
       <section className="services-section-final">
         <div className="container">
           <h2 className="section-title">УСЛУГИ КЛИНИКИ</h2>
@@ -101,8 +101,7 @@ const Services = () => {
                 <div className="card-content-final">
                   <h3 className="service-title-final">{service.title}</h3>
                   
-                  {/* ===== 5. "ПОДРОБНЕЕ" БАСКЫЧЫН ОҢДОЙБУЗ ===== */}
-                  {/* Эми ал шилтеме эмес, модалды ачуучу баскыч */}
+             
                   <button 
                     onClick={() => handleOpenModal(service)} 
                     className="btn-details-final"
@@ -119,8 +118,7 @@ const Services = () => {
         </div>
       </section>
 
-      {/* ===== 6. МОДАЛДЫК ТЕРЕЗЕНИН ӨЗҮН ЧАКЫРАБЫЗ ===== */}
-      {/* Бул терезе selectedService'те маалымат болгондо гана көрүнөт */}
+
       {selectedService && (
         <Modal title={selectedService.title} onClose={handleCloseModal}>
           <p>{selectedService.description}</p>

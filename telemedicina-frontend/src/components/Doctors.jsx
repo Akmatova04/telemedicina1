@@ -1,26 +1,25 @@
-import React, { useState, useEffect, useRef } from 'react'; // 1. useRef кошулду
+import React, { useState, useEffect, useRef } from 'react'; 
 import axios from 'axios';
 import './Doctors.css';
 
-// === Иконкалар үчүн SVG компоненттери ===
+
 const ExperienceIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>;
 const EducationIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>;
 const SpecialityIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m2.7 13.84 6.94 6.94c.39.39 1.02.39 1.41 0l11.32-11.31c.39-.39.39-1.02 0-1.41l-6.94-6.94c-.39-.39-1.02-.39-1.41 0L2.7 12.42c-.39.39-.39 1.02 0 1.42z"/><path d="m7.35 18.25-4.24-4.24"/></svg>;
 const HospitalIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 16V4H6v12H2v6h20v-6h-4zM10 10h4m-2-2v4"/></svg>;
 
 
-// === Негизги компонент ===
 const Doctors = () => {
-  // --- State жана Ref ---
+
   const [doctorsList, setDoctorsList] = useState([]);
   const [selectedDoctor, setSelectedDoctor] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
   
-  // 2. Сыдырма үчүн Ref жарыяланды
+
   const scrollContainerRef = useRef(null);
 
-  // --- useEffect (Серверден маалымат алуу) ---
+
   useEffect(() => {
     axios.get('http://127.0.0.1:8001/api/doctors/')
       .then(response => {
@@ -35,7 +34,7 @@ const Doctors = () => {
       });
   }, []);
 
-  // --- Функциялар ---
+
    const scrollRight = () => {
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollBy({ left: 350, behavior: 'smooth' });
@@ -47,7 +46,7 @@ const Doctors = () => {
     }
   };
 
-  // 3. Кайталанган функциялар алынып салынды, бирден гана калтырылды
+
   const openDoctorModal = (doctorId) => {
     axios.get(`http://127.0.0.1:8001/api/doctors/${doctorId}/`)
       .then(response => {
@@ -63,7 +62,7 @@ const Doctors = () => {
     setSelectedDoctor(null);
   };
 
-  // --- JSX (Компоненттин көрүнүшү) ---
+
   return (
     <>
       <section id="doctors" className="doctors-section">
@@ -77,7 +76,7 @@ const Doctors = () => {
         {isLoading && <p className="loading-message">Жүктөлүүдө...</p>}
         {error && <p className="error-message">{error}</p>}
         
-        {/* 4. Сыдырма үчүн туура JSX структурасы кошулду */}
+
         {!isLoading && !error && (
           <div className="doctors-slider-wrapper">
             <button onClick={scrollLeft} className="scroll-btn prev">&#8249;</button>
@@ -106,7 +105,6 @@ const Doctors = () => {
         )}
       </section>
 
-      {/* --- Модалдык терезе (өзгөрүүсүз калды) --- */}
       {selectedDoctor && (
         <div className="modal-overlay" onClick={closeModal}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>

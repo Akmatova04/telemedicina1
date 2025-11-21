@@ -1,7 +1,7 @@
-// src/components/DoctorInfoCard.jsx (ЖАҢЫ ФАЙЛ)
+
 
 import React from 'react';
-import './DoctorInfoCard.css'; // Бул файлды кийинки кадамда түзөбүз
+import './DoctorInfoCard.css'; 
 
 const DoctorInfoCard = ({ doctor }) => {
     if (!doctor) return null;

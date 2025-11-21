@@ -1,4 +1,3 @@
-# main/urls.py (ТУУРА ВЕРСИЯ)
 
 from rest_framework.routers import DefaultRouter
 from .views import DoctorViewSet

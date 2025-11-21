@@ -1,11 +1,11 @@
-# main/admin.py
+
 
 from django.contrib import admin
 from .models import Doctor, Review
 
 @admin.register(Doctor)
 class DoctorAdmin(admin.ModelAdmin):
-    # Дарыгерлердин тизмесинде ушул талаалар көрүнүп турат
+
     list_display = (
         'name', 
         'specialty', 

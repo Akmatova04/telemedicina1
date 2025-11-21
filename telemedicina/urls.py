@@ -15,7 +15,6 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 
-# telemedicina/urls.py (ТУУРА ВЕРСИЯ)
 
 from django.contrib import admin
 from django.urls import path, include
@@ -24,9 +23,9 @@ from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/', include('main.urls')), # БУЛ САТЫР СӨЗСҮЗ УШУНДАЙ БОЛУШУ КЕРЕК
+    path('api/', include('main.urls')), 
 ]
 
-# Бул бөлүк сүрөттөрдү көрсөтүү үчүн маанилүү
+
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

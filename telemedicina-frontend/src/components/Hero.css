@@ -1,13 +1,13 @@
-/* src/components/Hero.css (ЖАҢЫ ЖАНА КООЗ ВЕРСИЯ) */
+
 
 .hero-section-new {
   padding: 60px 0;
   background-color: #fff;
   position: relative;
-  overflow: hidden; /* Фондун сыртка чыгып кетпеши үчүн */
+  overflow: hidden; 
 }
 
-/* Фондогу көк фигура */
+
 .hero-section-new::before {
   content: '';
   position: absolute;
@@ -29,7 +29,7 @@
   z-index: 2;
 }
 
-/* Сол тарап */
+
 .hero-left-new { flex: 1.2; }
 .hero-title-block h1 {
   font-size: 52px;
@@ -51,7 +51,7 @@
   max-width: 500px;
 }
 
-/* Кнопкалар */
+
 .hero-actions {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
@@ -97,7 +97,7 @@
 .action-card.secondary { background-color: #fcebeb; color: #1a2a4d; }
 .action-card.tertiary { background-color: #f0f2f5; color: #1a2a4d; }
 
-/* Оң тарап */
+
 .hero-right-new { flex: 1; }
 .hero-image-wrapper { position: relative; }
 .doctors-team-photo { width: 100%; border-radius: 24px; }
@@ -126,14 +126,13 @@
 }
 @media (max-width: 992px) {
   .hero-container-new {
-    flex-direction: column; /* Элементтерди тигинен жайгаштыруу */
-    text-align: center;
+    flex-direction: column; /
   }
   .hero-left-new, .hero-right-new {
     width: 100%;
   }
   .hero-actions {
-    grid-template-columns: 1fr; /* Кнопкаларды бир катарга тизүү */
+    grid-template-columns: 1fr; 
   }
   .hero-left-new {
     display: flex;
@@ -148,9 +147,7 @@
     border-bottom-left-radius: 100px;
   }
 }
-/* Hero.css файлынын аягына кошулат */
 
-/* ===== МОДАЛДЫК ТЕРЕЗЕНИН СТИЛДЕРИ ===== */
 .modal-overlay {
   position: fixed;
   top: 0;

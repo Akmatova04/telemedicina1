@@ -1,11 +1,10 @@
-// src/components/Reviews.jsx
+
 
 import React, { useState, useRef } from 'react';
 import ReviewForm from './ReviewForm';
 import './Reviews.css';
 
-// === Баштапкы пикирлердин маалыматтары ===
-// Эми баарынын сүрөтү бирдей
+
 const initialReviewsData = [
  {
     id: 1,
@@ -15,7 +14,7 @@ const initialReviewsData = [
     rating: 5,
   },
 
-  // --- 2-пикир ---
+
   {
     id: 2,
     author: 'Урмат Исаков',
@@ -24,7 +23,7 @@ const initialReviewsData = [
     rating: 5,
   },
 
-  // --- 3-пикир ---
+
   {
     id: 3,
     author: 'Жазгуль Асанова',
@@ -39,7 +38,7 @@ const Reviews = () => {
   const [isFormVisible, setIsFormVisible] = useState(false);
   const [reviews, setReviews] = useState(initialReviewsData);
 
-  // Слайдерди жылдыруу функциясы
+
   const scroll = (direction) => {
     if (scrollContainerRef.current) {
       const scrollAmount = 350;
@@ -50,18 +49,18 @@ const Reviews = () => {
     }
   };
   
-  // Жаңы пикирди кабыл алуу функциясы
+
   const handleReviewSubmit = (newReview) => {
     const reviewWithId = { 
       ...newReview, 
       id: Date.now(), 
-      photo: '/images/default-avatar.jpg' // Ар бир жаңы пикирге ушул сүрөт коюлат
+      photo: '/images/default-avatar.jpg' 
     };
     setReviews([reviewWithId, ...reviews]);
-    setIsFormVisible(false); // Форманы жабуу
+    setIsFormVisible(false);
   };
 
-  // Пикирди өчүрүү функциясы
+
   const handleDeleteReview = (reviewId) => {
     if (window.confirm('Вы уверены, что хотите удалить этот отзыв?')) {
       setReviews(reviews.filter(review => review.id !== reviewId));

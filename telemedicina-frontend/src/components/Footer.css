@@ -1,4 +1,4 @@
-/* src/components/Footer.css (ЧЫНЫГЫ ИКОНКАЛАРДЫН СТИЛИ) */
+
 
 .footer-section {
   background-color: #1a2a4d;
@@ -46,17 +46,17 @@
 }
 .social-icons a { display: inline-flex; }
 
-/* СОЦИАЛДЫК ТАРМАКТАРДЫН ЧЫНЫГЫ КӨРҮНҮШҮ ҮЧҮН СТИЛДЕР */
+
 .social-icons svg {
   width: 28px;
   height: 28px;
-  fill: rgba(255, 255, 255, 0.7); /* Иконканын ичин толтурабыз */
-  stroke: none; /* Сызыгын алып салабыз */
+  fill: rgba(255, 255, 255, 0.7); 
+  stroke: none; 
   stroke-width: 0;
   transition: all 0.3s ease;
 }
 .social-icons a:hover svg {
-  fill: #ffffff; /* Чычканды алып барганда ак түскө өзгөрөт */
+  fill: #ffffff; 
   transform: scale(1.1);
 }
 
